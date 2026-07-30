@@ -1,0 +1,28 @@
+"""Taste-receptor and taste-transduction gene lists used in the ToMMo application."""
+
+TAS1R_GENES = ["TAS1R1", "TAS1R2", "TAS1R3"]
+
+TAS2R_GENES = [
+    "TAS2R8",
+    "TAS2R9",
+    "TAS2R10",
+    "TAS2R14",
+    "TAS2R16",
+    "TAS2R38",
+    "TAS2R46",
+]
+
+SCNN1_GENES = ["SCNN1A", "SCNN1B", "SCNN1D", "SCNN1G"]
+
+TASTE_TRANSDUCTION_GENES = ["OTOP1", "GNAT3", "GNG13", "PLCB2", "ITPR3", "TRPM5"]
+
+TASTE_RECEPTOR_GENES = (
+    TAS1R_GENES + TAS2R_GENES + SCNN1_GENES + TASTE_TRANSDUCTION_GENES
+)
+
+TASTE_GENE_GROUPS = {
+    "TAS1R": TAS1R_GENES,
+    "TAS2R": TAS2R_GENES,
+    "SCNN1": SCNN1_GENES,
+    "taste_transduction": TASTE_TRANSDUCTION_GENES,
+}
